@@ -6,6 +6,10 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased] ##
 
+## [0.2.7] - 2026-11-29 ##
+
+> This is going straight to the pool room.
+
 ### Added ###
 - Even with `-C panic=abort`, `rust-std` contains code for dealing with
   backtraces which makes our binaries much larger than necessary and the only
@@ -853,7 +857,8 @@ Initial release.
   - C FFI.
   - Python bindings.
 
-[Unreleased]: https://github.com/cyphar/libpathrs/compare/v0.2.6...HEAD
+[Unreleased]: https://github.com/cyphar/libpathrs/compare/v0.2.7...HEAD
+[0.2.7]: https://github.com/cyphar/libpathrs/compare/v0.2.6...v0.2.7
 [0.2.6]: https://github.com/cyphar/libpathrs/compare/v0.2.5...v0.2.6
 [0.2.5]: https://github.com/cyphar/libpathrs/compare/v0.2.4...v0.2.5
 [0.2.4]: https://github.com/cyphar/libpathrs/compare/v0.2.3...v0.2.4
