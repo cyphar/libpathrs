@@ -437,7 +437,8 @@ func ProcfsOpen(how *ProcfsOpenHow) (uintptr, error) {
 
 // VersionInfo is a Go-friendly form of pathrs_version_info_t (struct).
 type VersionInfo struct {
-	VersionString string
+	VersionString     string
+	dummyPrivateField [0]byte
 }
 
 // versionInfo is pathrs_version_info_t (struct).
